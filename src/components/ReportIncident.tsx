@@ -299,12 +299,12 @@ export default function ReportIncident({
                     {pickedLocation.lat.toFixed(5)}, {pickedLocation.lng.toFixed(5)}
                   </span>
                 </span>
-                <Button
-                  size="xs"
-                  variant="secondary"
-                  onClick={() => setIsFormOpen(true)}
-                  className="h-8 px-3"
-                >
+<Button
+  size="sm"
+  variant="secondary"
+  onClick={() => setIsFormOpen(true)}
+  className="h-8 px-3"
+>
                   Continue
                 </Button>
               </div>
